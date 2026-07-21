@@ -1,0 +1,14 @@
+/* Footer hover effects via CSS (server component safe) */
+.footer-link {
+  color: #93b4d8;
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+.footer-link:hover { color: #ffffff; }
+
+.footer-social {
+  color: #93b4d8;
+  transition: color 0.2s;
+}
+.footer-social:hover { color: #3b82c4; }

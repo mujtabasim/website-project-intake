@@ -1,0 +1,9 @@
+TODO List:
+
+1. Create a loadtest for the website
+2. improve load times
+3. add buttons in necessary locations
+4. pixel ID
+5. Analytics overall
+6. capture user interest
+7. Lastly convince the client with the visuals.

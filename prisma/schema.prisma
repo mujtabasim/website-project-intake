@@ -1,0 +1,18 @@
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Lead {
+  id        String   @id @default(uuid())
+  firstName String
+  lastName  String
+  email     String
+  company   String
+  message   String
+  status    String   @default("NEW")
+  createdAt DateTime @default(now())
+}
